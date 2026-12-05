@@ -12,10 +12,10 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 # Paste the one-time setup code here or set ZOMLBB_SETUP_CODE on your host.
 SETUP_CODE = ""
 SITE = "https://zoml.mizodevelopment.com"
-RELEASE = "v1.0.1-quickstart"
+RELEASE = "v1.0.2-one-port"
 ASSETS = {
-    "x86_64": ("amd64", "2bc3bfcbc02d8aeb34ecc5b8355dd9c8ff401132de039a441ea8621c390ddf2d"),
-    "aarch64": ("arm64", "a9125ed5639f9a8eec556f08a18381239ac583b7a7d4c2e2d01119fa226d8b28"),
+    "x86_64": ("amd64", "e635baf7e0b588ffbbe40ccb7ffd5a3d249c13c70c1f2cc6c3be7ea58223e144"),
+    "aarch64": ("arm64", "1d0f9e5a7040b02e681b9099e8c5c089438fbba76716d6fcd8e69ba54c744e99"),
 }
 MAX_BYTES = 24 * 1024 * 1024
 
