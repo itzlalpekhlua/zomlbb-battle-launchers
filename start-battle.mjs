@@ -11,10 +11,10 @@ import { spawn } from "node:child_process";
 // Paste the one-time setup code here or set ZOMLBB_SETUP_CODE on your host.
 const SETUP_CODE = "";
 const site = "https://zoml.mizodevelopment.com";
-const release = "v1.0.2-one-port";
+const release = "v1.0.3-direct-tls";
 const assets = {
-  x64: { arch: "amd64", hash: "e635baf7e0b588ffbbe40ccb7ffd5a3d249c13c70c1f2cc6c3be7ea58223e144" },
-  arm64: { arch: "arm64", hash: "1d0f9e5a7040b02e681b9099e8c5c089438fbba76716d6fcd8e69ba54c744e99" },
+  x64: { arch: "amd64", hash: "e3cd8f5ff125611a80942841fc99e6a8187c9d37fde14ed02eeb845b8e96d419" },
+  arm64: { arch: "arm64", hash: "5ecbb43d13dcaddd501b73e98981a276926b390d8b612bcdae336d298150e9f5" },
 };
 const maxBytes = 24 * 1024 * 1024;
 
