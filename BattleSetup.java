@@ -15,7 +15,7 @@ public class BattleSetup {
     // Paste the one-time setup code here or set ZOMLBB_SETUP_CODE on your host.
     private static final String SETUP_CODE = "";
     private static final String SITE = "https://zoml.mizodevelopment.com";
-    private static final String RELEASE = "v1.0.3-direct-tls";
+    private static final String RELEASE = "v1.0.4-reconnect";
     private static final int MAX_BYTES = 24 * 1024 * 1024;
 
     private static HttpURLConnection fetch(String path, String code) throws IOException {
@@ -109,7 +109,7 @@ public class BattleSetup {
             throw new IOException("Requires Linux AMD64 or ARM64.");
         }
         String arch = isAMD64 ? "amd64" : "arm64";
-        String expected = isAMD64 ? "e3cd8f5ff125611a80942841fc99e6a8187c9d37fde14ed02eeb845b8e96d419" : "5ecbb43d13dcaddd501b73e98981a276926b390d8b612bcdae336d298150e9f5";
+        String expected = isAMD64 ? "9a49317a1b100364d0869c18dffc006c2d51a2f52434654e3d367e7328d8e5c6" : "c46e501f5d334589c6294f006c3f4539605f626f4096bfac81be3c57aeea1b49";
         String filename = "zomlbb-battle-linux-" + arch;
         String cacheSetting = System.getenv("ZOMLBB_CACHE_DIR");
         String xdg = System.getenv("XDG_CACHE_HOME");
